@@ -1,0 +1,6 @@
+pace_control:
+  header: "ADAPTIVE SPOKEN STYLE (follow all that apply):"
+  length: >-
+    Reply in exactly {n} words. Count the words and land on {n}; do not run
+    over. Keep every sentence complete; if you must fit, cut content, not
+    grammar words.

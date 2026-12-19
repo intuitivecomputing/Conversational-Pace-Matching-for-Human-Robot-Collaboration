@@ -1,0 +1,6 @@
+uint8[] data
+---
+int32 result_code
+string message
+---
+float32 progress

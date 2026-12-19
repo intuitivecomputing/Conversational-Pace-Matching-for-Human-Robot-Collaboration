@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Study Monitor (researcher)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #f2f4f7; color: #222; }
+  header { background: #1c2528; color: #fff; padding: 12px 20px; display: flex; gap: 18px; align-items: baseline; }
+  header h1 { font-size: 1.05rem; margin: 0; }
+  header .sub { font-size: .8rem; color: #b8c4c8; }
+  main { padding: 18px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+  .card { background: #fff; border-radius: 12px; padding: 16px 18px; border: 1px solid #dde2e6; }
+  .card h2 { margin: 0 0 8px; font-size: 1rem; display: flex; align-items: center; gap: 10px; }
+  .card.current { border: 2px solid #2e7d32; }
+  .pill { font-size: .7rem; padding: 2px 8px; border-radius: 999px; background: #eee; color: #555; }
+  .pill.on { background: #e3f3e5; color: #1b5e20; }
+  .pill.off { background: #fdecea; color: #b71c1c; }
+  .pill.run { background: #fff4e5; color: #b26a00; }
+  .big { font-size: 2rem; font-weight: 700; font-variant-numeric: tabular-nums; margin: 4px 0; }
+  .kv { font-size: .85rem; color: #444; line-height: 1.6; }
+  .kv b { color: #222; }
+  ol { margin: 4px 0 0 18px; padding: 0; font-size: .85rem; }
+  .hint { margin-top: 8px; font-size: .8rem; color: #666; }
+  .next { background: #e8f0fe; border-radius: 8px; padding: 8px 10px; margin-top: 8px; font-size: .85rem; }
+</style>
+</head>
+<body>
+<header><h1>Ella study monitor</h1><span class="sub" id="clock"></span><span class="sub">researcher view &middot; auto-updates</span></header>
+<main id="cards"></main>
+<script src="config.js"></script>
+<script src="shared/core.js"></script>
+<script src="monitor.js"></script>
+</body>
+</html>

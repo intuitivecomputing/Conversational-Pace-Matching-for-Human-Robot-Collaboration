@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ella Study — Start</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="shared/style.css">
+<style>
+  body { display: block; background: #fff; }
+  .start-wrap { min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; padding: 40px 20px;
+    box-sizing: border-box; text-align: center; }
+  .start-card { width: 100%; max-width: 540px; }
+  .start-card h1 { font-size: 1.7rem; margin: 0 0 8px; color: #222; }
+  .start-card p { color: #444; line-height: 1.55; font-size: 1.05rem; margin: 10px 0; }
+  .welcome-emoji { font-size: 3.6rem; margin-bottom: 6px; }
+  .researcher-box { margin: 24px auto 0; max-width: 380px; text-align: left;
+    background: #f7f8fa; border: 1px solid #e2e4e8; border-radius: 10px; padding: 18px; }
+  .researcher-box .rlabel { display: block; font-size: .72rem; font-weight: 700;
+    color: #888; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 8px; }
+  .researcher-box input { width: 100%; box-sizing: border-box; padding: 12px;
+    font-size: 1.15rem; border: 1px solid #cfd4db; border-radius: 8px; }
+  .set-btn { margin-top: 12px; width: 100%; padding: 12px; font-size: 1.02rem;
+    background: #2e7d32; color: #fff; border: 0; border-radius: 8px; cursor: pointer; }
+  .set-btn:hover { background: #1b5e20; }
+  .set-btn:disabled { background: #9e9e9e; cursor: not-allowed; }
+  .go-btn { display: inline-block; margin-top: 6px; padding: 15px 30px; font-size: 1.12rem;
+    font-weight: 600; background: #2e7d32; color: #fff; border: 0; border-radius: 10px;
+    cursor: pointer; text-decoration: none; }
+  .go-btn:hover { background: #1b5e20; }
+  .order-note { margin-top: 18px; font-size: .85rem; color: #1b5e20; font-weight: 600; }
+  .change-pid { margin-top: 10px; font-size: .8rem; color: #999; background: none;
+    border: 0; cursor: pointer; text-decoration: underline; }
+  .hidden { display: none !important; }
+  .ui-version { margin-top: 30px; font-size: .72rem; color: #c4c4c4; }
+</style>
+</head>
+<body>
+<div class="start-wrap">
+
+  <div class="start-card" id="setup-stage">
+    <h1>Ella Study</h1>
+    <p><b>Researcher:</b> enter the participant ID for this session. This sets
+    the counterbalanced task order for the whole session.</p>
+    <div class="researcher-box">
+      <span class="rlabel">Participant ID</span>
+      <input id="pid-input" type="text" inputmode="numeric" autocomplete="off"
+             placeholder="e.g. 1" autofocus>
+      <button id="set-btn" class="set-btn">Set participant &amp; continue</button>
+    </div>
+  </div>
+
+  <div class="start-card hidden" id="welcome-stage">
+    <div class="welcome-emoji">&#x1F44B;</div>
+    <h1>Welcome!</h1>
+    <p>Thank you for taking part in this study. You will first have a short
+    practice conversation with Ella, and then work through two short tasks
+    together.</p>
+    <p>Before we begin, please fill out the <b>pre-study questionnaire</b>.</p>
+    <a class="quiz-link" target="_blank" rel="noopener"
+       href="#questionnaire-link">
+      Pre-study questionnaire
+      <small>please fill this out before continuing</small></a>
+    <p style="margin-top:28px;">When you are ready:</p>
+    <a class="go-btn" id="go-practice" href="practice.html">Go to practice conversation &rarr;</a>
+    <div class="order-note" id="order-note"></div>
+    <button class="change-pid" id="change-pid">Change participant ID</button>
+  </div>
+
+  <div class="ui-version" id="ui-version"></div>
+</div>
+
+<script src="config.js"></script>
+<script src="shared/core.js"></script>
+<script src="start.js"></script>
+</body>
+</html>

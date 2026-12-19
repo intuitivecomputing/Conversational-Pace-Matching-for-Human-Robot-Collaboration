@@ -1,0 +1,9 @@
+string text
+---
+int32 result_code
+string message
+float32 duration
+---
+float32 progress
+string current_state
+float32 audio_progress

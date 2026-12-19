@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Desert Survival Kit</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="shared/style.css">
+</head>
+<body>
+<div id="side"></div>
+<div id="main">
+  <div class="board">
+    <div class="zone">
+      <h2>&#x1F392; Backpack — ranked</h2>
+      <div class="hint">Max 8 items, #1 = most important. Drag to add, remove, or reorder.</div>
+      <div id="kit" class="itemlist"></div>
+    </div>
+    <div class="zone">
+      <h2>Available items</h2>
+      <div class="hint">Items not (yet) in the backpack.</div>
+      <div id="bench" class="itemlist"></div>
+    </div>
+  </div>
+</div>
+<script src="https://unpkg.com/sortablejs@1.15.2/Sortable.min.js"></script>
+<script src="config.js"></script>
+<script src="shared/core.js"></script>
+<script src="task2.js"></script>
+</body>
+</html>

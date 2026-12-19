@@ -1,0 +1,10 @@
+uint32  index
+string  prompt
+string  context_before
+string  context_after
+string  target_vocab
+string  type
+uint32  depth
+---
+bool    success
+string  final_reply

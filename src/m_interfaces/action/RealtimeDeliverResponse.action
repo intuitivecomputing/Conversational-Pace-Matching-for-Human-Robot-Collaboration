@@ -1,0 +1,11 @@
+string delivery_packet_json
+---
+int32 result_code
+string message
+float32 duration
+int32 segments_completed
+---
+float32 progress
+string current_state
+int32 current_segment
+float32 segment_progress

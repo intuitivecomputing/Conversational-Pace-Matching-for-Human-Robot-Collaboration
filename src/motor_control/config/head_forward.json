@@ -1,0 +1,5 @@
+{
+  "head_pitch_offset": 135.0,
+  "head_yaw_offset": 141.0,
+  "note": "servo-space angles meaning 'looking forward'; applied as offsets so robot-angle 0 == forward"
+}

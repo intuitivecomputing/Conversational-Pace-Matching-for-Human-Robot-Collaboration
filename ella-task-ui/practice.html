@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Practice Conversation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="shared/style.css">
+<style>
+  .practice-stage { height: 100%; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 18px;
+    background: #f2f4f7; }
+  .practice-stage .emoji { font-size: 4.5rem; }
+  .practice-stage .text { font-size: 1.15rem; color: #444;
+    max-width: 480px; text-align: center; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div id="side"></div>
+<div id="main">
+  <div class="practice-stage">
+    <div class="emoji" id="stage-emoji">&#x1F399;&#xFE0F;</div>
+    <div class="text" id="stage-text">Read the instructions on the left,
+      then press &ldquo;Start conversation&rdquo; when you are ready.</div>
+  </div>
+</div>
+<script src="config.js"></script>
+<script src="shared/core.js"></script>
+<script src="practice.js"></script>
+</body>
+</html>

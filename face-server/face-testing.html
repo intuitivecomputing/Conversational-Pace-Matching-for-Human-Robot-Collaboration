@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Eye Expressions Testing Interface</title>
+
+    <link rel="stylesheet" href="face.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bangers&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="buttons">
+      <button onclick="face.startBreathing()">Breathing</button>
+      <button onclick="face.expressListening()">Listening</button>
+      <button onclick="face.expressDisgust()">Disgust</button>
+      <button onclick="face.startTalking()">Talking</button>
+      <button onclick="face.startBlinking()">Blinking</button>
+      <button onclick="face.expressThinking()">Thinking</button>
+      <button onclick="face.resetToOriginalState()">Reset</button>
+    </div>
+
+    <div class="face">
+      <div class="eye left">
+        <div class="eyelid upper"></div>
+        <div class="eyelid lower"></div>
+      </div>
+      <div class="mouth"></div>
+      <div class="eye right">
+        <div class="eyelid upper"></div>
+        <div class="eyelid lower"></div>
+      </div>
+    </div>
+
+    <script src="https://cdn.socket.io/4.0.0/socket.io.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="face.js"></script>
+  </body>
+</html>

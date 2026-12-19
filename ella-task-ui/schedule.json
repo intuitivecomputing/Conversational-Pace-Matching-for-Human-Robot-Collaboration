@@ -1,0 +1,662 @@
+{
+ "1": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "2": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "3": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "4": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "5": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "6": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "7": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "8": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "9": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "10": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "11": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "12": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "13": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "14": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "15": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "16": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "17": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "18": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "19": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "20": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "21": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "22": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "23": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "24": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "25": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "26": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "27": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "28": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "29": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "30": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "31": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "32": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "33": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "34": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "35": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "36": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "37": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "38": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "39": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "40": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "41": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "42": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "43": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "44": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "45": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "46": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "47": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "48": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "49": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "50": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "51": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "52": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "53": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "54": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "55": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "56": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ },
+ "57": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "A"
+ },
+ "58": {
+  "order": [
+   "task2",
+   "task3"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "B"
+ },
+ "59": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Baseline",
+   "Ours"
+  ],
+  "sequence": "C"
+ },
+ "60": {
+  "order": [
+   "task3",
+   "task2"
+  ],
+  "models": [
+   "Ours",
+   "Baseline"
+  ],
+  "sequence": "D"
+ }
+}

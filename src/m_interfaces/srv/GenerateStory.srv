@@ -1,0 +1,6 @@
+string vocabs
+string num_stories_expected
+---
+string story_paths     
+bool   success
+string error_message

@@ -1,0 +1,7 @@
+float32[] at
+float32[] duration
+string[]  joint_names
+float32[] joint_angles
+---
+bool   success
+string message
